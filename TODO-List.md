@@ -1,5 +1,3 @@
-# TODO List
-
 - Babel after crisper in vulcanize task !!!!
 - BArva ikon - lupa
 - Speed Index https://developers.google.com/web/showcase/case-study/service-workers-iowa?hl=en
