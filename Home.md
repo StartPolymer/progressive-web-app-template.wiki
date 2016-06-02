@@ -1,3 +1,3 @@
 Welcome to the progressive-web-app-template wiki!
 
-[TODO List](todo)
+[TODO List](TODO-List)
